@@ -18,7 +18,7 @@ curl -L https://github.com/docker/compose/releases/download/1.17.0/docker-compos
 
 `sudo chmod +x /usr/local/bin/docker-compose`
 
-`git clone https://github.com/thienngho/PiggyMetrics.git`
+`git clone https://github.com/qingjie/PiggyMetrics.git`
 
 `cd PiggyMetrics`
 
