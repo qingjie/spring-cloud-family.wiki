@@ -1,0 +1,1 @@
+scp -i operr3-dev.pem ~/Desktop/Operr3_ERD-change-log.txt ubuntu@34.231.47.10:
